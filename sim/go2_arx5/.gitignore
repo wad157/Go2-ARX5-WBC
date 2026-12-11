@@ -1,0 +1,8 @@
+assets/source/
+generated/
+output/
+__pycache__/
+*.pyc
+*.png
+*.log
+.writers/

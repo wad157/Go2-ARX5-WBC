@@ -1,0 +1,10 @@
+998a93efebbd0399b96ba7353cb254df889ec45c7d1dc40379e7cef2c8fbb613  docs/reproducibility/go2-arx5/2026-11-30-source.tar.gz
+6a0a0187239d103d85abd140b30c8198f9106193fca0bd5cfa0b6fdd50ab03fe  docs/reproducibility/go2-arx5/2026-12-01-source.tar.gz
+1d56dff4f949e59c2be029663bafb56237776a44b485689f95bea344e04b51cf  docs/reproducibility/go2-arx5/historical-robot.tar.gz
+d64c1bed0a43dec9b631c3f4e883d0ff3aca40a775d777ed112eb8c7ad5f2165  docs/reproducibility/go2-arx5/historical-requirements.txt
+9e3531e8982fa9df0307de92c3455becfc1cfa9c4a1dc7c556489cb78819d70a  logs/Go2ARX5-FixedArm-Locomotion/2026-11-29_14-24-58/actor_initial.pt
+90f65ee6c27b69b9248c54eb37e3914e4fb73bbd15302a8530e913e3b210fa7c  logs/Go2ARX5-FixedArm-Locomotion/2026-11-29_14-24-58/actor.pt
+3848821e69150153a6c521c2239ee307c9d46fdd63b94744ad4135da8a59aabe  logs/Go2ARX5-FixedArm-Locomotion/2026-11-30_14-33-36/actor_initial.pt
+76f379e05ee0637062bf023a6cd346c519385121533446d2b5f76b72245d002b  logs/Go2ARX5-FixedArm-Locomotion/2026-11-30_14-33-36/actor.pt
+00550ca29bcf0705a14f28561e02e95cc2718a85ed06a8eb2e8ee5d76d772729  logs/Go2ARX5-FixedArm-Locomotion/2026-12-01_01-46-49/actor_initial.pt
+87a3d2cfa4071cf57bf6153c6dd9ab175b9908f6bc304220a3c15f59b92cd68b  logs/Go2ARX5-FixedArm-Locomotion/2026-12-01_01-46-49/actor.pt

@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "source": {
+    "repo": "https://github.com/real-stanford/umi-on-legs.git",
+    "commit": "d75c9c182d8044dadf53043612da2ffbf1936a97",
+    "sparse_paths": [
+      "mani-centric-wbc/resources/robots"
+    ],
+    "license": "MIT",
+    "license_file": "LICENSE",
+    "copyright": "Copyright (c) 2024 Huy Ha, Yihuai Gao"
+  },
+  "urdf": {
+    "upstream_path": "mani-centric-wbc/resources/robots/go2_arx5/go2_arx5_finray_x85_z94.urdf",
+    "staged_path": "assets/robot/go2_arx5.urdf",
+    "sha256": "b20734782101b7bbd1bd1a1b7dc4bd5dcf61abc982a65f37eabc2f49b51babf2",
+    "bytes": 45671
+  },
+  "meshes": [
+    {
+      "path": "assets/robot/resources/robots/go2_arx5/arx5_meshes/base_link_new.stl",
+      "sha256": "f02bb5c799fc96c0cd89e9132844cdb02f654190350eeb81beb3490eaebf3e72",
+      "bytes": 1804484
+    },
+    {
+      "path": "assets/robot/resources/robots/go2_arx5/arx5_meshes/collider.obj",
+      "sha256": "02a9c69cb51ec3c2859306e0c86d33e09585cdac5d63d901351e0cc6d76335a9",
+      "bytes": 1306
+    },
+    {
+      "path": "assets/robot/resources/robots/go2_arx5/arx5_meshes/link1_new.stl",
+      "sha256": "c20c0ae8a24728449cc5659027a5adb2362a862a0216b718cb4b483d6af5d9ca",
+      "bytes": 240034
+    },
+    {
+      "path": "assets/robot/resources/robots/go2_arx5/arx5_meshes/link2_new.stl",
+      "sha256": "d6386cc8853ea3a204bf275af3abd5a39e9f77ceda9b322a9361c3d1f79e1577",
+      "bytes": 4509584
+    },
+    {
+      "path": "assets/robot/resources/robots/go2_arx5/arx5_meshes/link3_new.stl",
+      "sha256": "60ed0ee2102301084bc4a39c8a23d0ac41fd52d6281af099c4dcf8c880a1d481",
+      "bytes": 1956784
+    },
+    {
+      "path": "assets/robot/resources/robots/go2_arx5/arx5_meshes/link4_new.stl",
+      "sha256": "9909eff86023dc339e7f32d7e4f9f9ce1597f2a55f25132d1576d36725d6834e",
+      "bytes": 146384
+    },
+    {
+      "path": "assets/robot/resources/robots/go2_arx5/arx5_meshes/link5_new.stl",
+      "sha256": "67a636f1871e2e4646623e07c07bf5e00aeb28b710cbd789df18ecaa9f0dc134",
+      "bytes": 2270184
+    },
+    {
+      "path": "assets/robot/resources/robots/go2_arx5/arx5_meshes/link6_truncated.stl",
+      "sha256": "baa8150259c8bea9385fd5e9a23dc35cb0415732c37b68b3b7adae97f2fe5f05",
+      "bytes": 2492184
+    },
+    {
+      "path": "assets/robot/resources/robots/go2_arx5/arx5_meshes/one_piece_wide_grasp_finray_finger.obj",
+      "sha256": "804acfa6cea0a71994916a94c8c22ea2e605d6b54c2bc146c03b24572191a262",
+      "bytes": 480118
+    },
+    {
+      "path": "assets/robot/resources/robots/go2_description/dae/base.dae",
+      "sha256": "e52bebbb5c7ff1f6aedee620c9b5b349f6e965360ecc63a9bb743eeff2d0be64",
+      "bytes": 10727399
+    },
+    {
+      "path": "assets/robot/resources/robots/go2_description/dae/calf.dae",
+      "sha256": "29872fa1a435b92bc2b395fdfa7f0aee26101db3c494681896bd4ef24ee7883c",
+      "bytes": 1125517
+    },
+    {
+      "path": "assets/robot/resources/robots/go2_description/dae/calf_mirror.dae",
+      "sha256": "79c66be7ed06760bd5001c067a1fb0ac517f639d8b1a5f89be471903b3f359e1",
+      "bytes": 1125457
+    },
+    {
+      "path": "assets/robot/resources/robots/go2_description/dae/foot.dae",
+      "sha256": "ffbd95fd641866ce9bd277aa249b92dafc9148d70131fa2c52709a35ce5b710b",
+      "bytes": 506988
+    },
+    {
+      "path": "assets/robot/resources/robots/go2_description/dae/hip.dae",
+      "sha256": "8735e10617afe252cef0844c1d139d15bc6d4c653660d742fea9fe05c2704d8f",
+      "bytes": 4666421
+    },
+    {
+      "path": "assets/robot/resources/robots/go2_description/dae/thigh.dae",
+      "sha256": "a622381ae308897ff143b8bbf02f075457c342b22984205040424a5a983246fa",
+      "bytes": 3884136
+    },
+    {
+      "path": "assets/robot/resources/robots/go2_description/dae/thigh_mirror.dae",
+      "sha256": "c7bae0b0565c2aa4b7cc15a538d795e9153e0f10c821cc18429e92693172bdc6",
+      "bytes": 3896575
+    }
+  ],
+  "verified_structure": {
+    "robot": "go2arx5_finray",
+    "links": 41,
+    "joints": 40,
+    "revolute": 18,
+    "fixed": 22,
+    "actuated_joints": [
+      "FL_hip_joint",
+      "FL_thigh_joint",
+      "FL_calf_joint",
+      "FR_hip_joint",
+      "FR_thigh_joint",
+      "FR_calf_joint",
+      "RL_hip_joint",
+      "RL_thigh_joint",
+      "RL_calf_joint",
+      "RR_hip_joint",
+      "RR_thigh_joint",
+      "RR_calf_joint",
+      "joint1",
+      "joint2",
+      "joint3",
+      "joint4",
+      "joint5",
+      "joint6"
+    ],
+    "mount": {
+      "joint": "trunk_arm_joint",
+      "type": "fixed",
+      "parent": "base",
+      "child": "base_arm_link",
+      "xyz": [
+        0.085,
+        0.0,
+        0.094
+      ],
+      "rpy": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "third_party": [
+    {
+      "component": "Unitree Go2 description (URDF + DAE meshes)",
+      "license": "BSD-3-Clause",
+      "copyright": "Copyright (c) 2016-2022 HangZhou YuShu TECHNOLOGY CO.,LTD. (Unitree Robotics)",
+      "url": "https://github.com/unitreerobotics/unitree_ros"
+    },
+    {
+      "component": "ARX5 arm meshes",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2024 Yihuai Gao",
+      "url": "https://github.com/real-stanford/arx5-sdk"
+    }
+  ]
+}

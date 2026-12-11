@@ -218,3 +218,7 @@ __marimo__/
 **/logs/
 **/wandb/*
 **/artifacts/
+
+# RoboHarness harness local state (model credentials) and run outputs
+.local/
+sim/go2_arx5/output/

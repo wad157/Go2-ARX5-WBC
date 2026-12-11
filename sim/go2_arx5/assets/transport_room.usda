@@ -1,0 +1,259 @@
+#usda 1.0
+(
+    defaultPrim = "Room"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Room"
+{
+    def Material "Contact" (
+        prepend apiSchemas = ["PhysicsMaterialAPI"]
+    )
+    {
+        float physics:staticFriction = 1.05
+        float physics:dynamicFriction = 0.95
+        float physics:restitution = 0
+    }
+    def DomeLight "Ambient"
+    {
+        float inputs:intensity = 420
+    }
+    def RectLight "CeilingLight"
+    {
+        float inputs:intensity = 6500
+        float inputs:width = 3
+        float inputs:height = 1.2
+        double3 xformOp:translate = (2.3, 0.4, 2.65)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Cube "Floor" (prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"])
+    {
+        double size = 1
+        double3 xformOp:translate = (2.3, 0, -0.08)
+        float3 xformOp:scale = (7.5, 5.6, 0.16)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        color3f[] primvars:displayColor = [(0.36, 0.36, 0.35)]
+        rel material:binding:physics = </Room/Contact>
+    }
+
+    def Cube "FarWall" (prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"])
+    {
+        double size = 1
+        double3 xformOp:translate = (6.06, 0, 1.35)
+        float3 xformOp:scale = (0.12, 5.6, 2.7)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        color3f[] primvars:displayColor = [(0.73, 0.71, 0.64)]
+        rel material:binding:physics = </Room/Contact>
+    }
+
+    def Cube "LeftWall" (prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"])
+    {
+        double size = 1
+        double3 xformOp:translate = (2.3, 2.8, 1.35)
+        float3 xformOp:scale = (7.5, 0.12, 2.7)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        color3f[] primvars:displayColor = [(0.72, 0.7, 0.67)]
+        rel material:binding:physics = </Room/Contact>
+    }
+
+    def Cube "RightWall" (prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"])
+    {
+        double size = 1
+        double3 xformOp:translate = (2.3, -2.8, 1.35)
+        float3 xformOp:scale = (7.5, 0.12, 2.7)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        color3f[] primvars:displayColor = [(0.64, 0.67, 0.68)]
+        rel material:binding:physics = </Room/Contact>
+    }
+
+    def Cube "BackWall" (prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"])
+    {
+        double size = 1
+        double3 xformOp:translate = (-1.46, 0, 1.35)
+        float3 xformOp:scale = (0.12, 5.6, 2.7)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        color3f[] primvars:displayColor = [(0.7, 0.69, 0.65)]
+        rel material:binding:physics = </Room/Contact>
+    }
+
+    def Cube "FarBaseboard"
+    {
+        double size = 1
+        double3 xformOp:translate = (5.97, 0, 0.065)
+        float3 xformOp:scale = (0.045, 5.46, 0.13)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        color3f[] primvars:displayColor = [(0.23, 0.22, 0.2)]
+    }
+
+    def Cube "LeftBaseboard"
+    {
+        double size = 1
+        double3 xformOp:translate = (2.3, 2.7, 0.065)
+        float3 xformOp:scale = (7.26, 0.045, 0.13)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        color3f[] primvars:displayColor = [(0.23, 0.22, 0.2)]
+    }
+
+    def Cube "Workbench" (prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"])
+    {
+        double size = 1
+        double3 xformOp:translate = (4.92, 1.65, 0.78)
+        float3 xformOp:scale = (1.36, 0.7, 0.09)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        color3f[] primvars:displayColor = [(0.42, 0.27, 0.15)]
+        rel material:binding:physics = </Room/Contact>
+    }
+
+    def Cube "BenchLeg0" (prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"])
+    {
+        double size = 1
+        double3 xformOp:translate = (4.34, 1.37, 0.37)
+        float3 xformOp:scale = (0.095, 0.095, 0.74)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        color3f[] primvars:displayColor = [(0.17, 0.18, 0.19)]
+        rel material:binding:physics = </Room/Contact>
+    }
+
+    def Cube "BenchLeg1" (prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"])
+    {
+        double size = 1
+        double3 xformOp:translate = (5.48, 1.37, 0.37)
+        float3 xformOp:scale = (0.095, 0.095, 0.74)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        color3f[] primvars:displayColor = [(0.17, 0.18, 0.19)]
+        rel material:binding:physics = </Room/Contact>
+    }
+
+    def Cube "BenchLeg2" (prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"])
+    {
+        double size = 1
+        double3 xformOp:translate = (4.34, 1.94, 0.37)
+        float3 xformOp:scale = (0.095, 0.095, 0.74)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        color3f[] primvars:displayColor = [(0.17, 0.18, 0.19)]
+        rel material:binding:physics = </Room/Contact>
+    }
+
+    def Cube "BenchLeg3" (prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"])
+    {
+        double size = 1
+        double3 xformOp:translate = (5.48, 1.94, 0.37)
+        float3 xformOp:scale = (0.095, 0.095, 0.74)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        color3f[] primvars:displayColor = [(0.17, 0.18, 0.19)]
+        rel material:binding:physics = </Room/Contact>
+    }
+
+    def Cube "StorageCabinet" (prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"])
+    {
+        double size = 1
+        double3 xformOp:translate = (5.63, -1.77, 0.52)
+        float3 xformOp:scale = (0.66, 1.12, 1.04)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        color3f[] primvars:displayColor = [(0.29, 0.36, 0.39)]
+        rel material:binding:physics = </Room/Contact>
+    }
+
+    def Cube "CabinetLeftHandle"
+    {
+        double size = 1
+        double3 xformOp:translate = (5.28, -1.85, 0.7)
+        float3 xformOp:scale = (0.04, 0.025, 0.16)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        color3f[] primvars:displayColor = [(0.09, 0.09, 0.09)]
+    }
+
+    def Cube "CabinetRightHandle"
+    {
+        double size = 1
+        double3 xformOp:translate = (5.28, -1.68, 0.7)
+        float3 xformOp:scale = (0.04, 0.025, 0.16)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        color3f[] primvars:displayColor = [(0.09, 0.09, 0.09)]
+    }
+
+    def Cube "UtilityMat" (prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"])
+    {
+        double size = 1
+        double3 xformOp:translate = (1.5, 2.06, 0.004)
+        float3 xformOp:scale = (2.75, 0.79, 0.008)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        color3f[] primvars:displayColor = [(0.22, 0.23, 0.24)]
+        rel material:binding:physics = </Room/Contact>
+    }
+
+    def Cube "PickupMark"
+    {
+        double size = 1
+        double3 xformOp:translate = (2.38, 0.22, 0.0006)
+        float3 xformOp:scale = (0.28, 0.28, 0.001)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        color3f[] primvars:displayColor = [(0.5, 0.43, 0.25)]
+    }
+
+    def Cube "TrayFloor" (prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"])
+    {
+        double size = 1
+        double3 xformOp:translate = (3.94, -0.63, 0.009)
+        float3 xformOp:scale = (0.64, 0.54, 0.018)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        color3f[] primvars:displayColor = [(0.018, 0.17, 0.8)]
+        rel material:binding:physics = </Room/Contact>
+    }
+
+    def Cube "TrayNorth" (prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"])
+    {
+        double size = 1
+        double3 xformOp:translate = (3.94, -0.37, 0.034)
+        float3 xformOp:scale = (0.64, 0.02, 0.032)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        color3f[] primvars:displayColor = [(0.018, 0.12, 0.6)]
+        rel material:binding:physics = </Room/Contact>
+    }
+
+    def Cube "TraySouth" (prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"])
+    {
+        double size = 1
+        double3 xformOp:translate = (3.94, -0.89, 0.034)
+        float3 xformOp:scale = (0.64, 0.02, 0.032)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        color3f[] primvars:displayColor = [(0.018, 0.12, 0.6)]
+        rel material:binding:physics = </Room/Contact>
+    }
+
+    def Cube "TrayEast" (prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"])
+    {
+        double size = 1
+        double3 xformOp:translate = (4.25, -0.63, 0.034)
+        float3 xformOp:scale = (0.02, 0.5, 0.032)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        color3f[] primvars:displayColor = [(0.018, 0.12, 0.6)]
+        rel material:binding:physics = </Room/Contact>
+    }
+
+    def Cube "TrayWest" (prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"])
+    {
+        double size = 1
+        double3 xformOp:translate = (3.63, -0.63, 0.034)
+        float3 xformOp:scale = (0.02, 0.5, 0.032)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        color3f[] primvars:displayColor = [(0.018, 0.12, 0.6)]
+        rel material:binding:physics = </Room/Contact>
+    }
+
+    def Cylinder "Item" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsCollisionAPI", "PhysicsMassAPI", "MaterialBindingAPI"]
+    )
+    {
+        uniform token axis = "Z"
+        double height = 0.17
+        double radius = 0.035
+        float physics:mass = 0.08
+        double3 xformOp:translate = (2.38, 0.22, 0.086)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+        color3f[] primvars:displayColor = [(0.018, 0.68, 0.26)]
+        rel material:binding:physics = </Room/Contact>
+    }
+}

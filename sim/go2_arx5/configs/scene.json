@@ -1,0 +1,44 @@
+{
+  "robot": {
+    "prim_path": "/World/go2_arx5",
+    "base_z": 0.2968
+  },
+  "ground": {
+    "size": 20.0,
+    "thickness": 0.02,
+    "color": [0.22, 0.23, 0.24]
+  },
+  "lights": {
+    "dome_intensity": 600.0,
+    "distant_intensity": 1800.0,
+    "distant_angle": 4.0
+  },
+  "resolution": [1280, 720],
+  "cameras": {
+    "iso": {
+      "eye": [2.0, -2.0, 1.15],
+      "target": [0.05, 0.0, 0.3],
+      "focal_length": 32.0
+    },
+    "iso_tall": {
+      "eye": [2.6, -2.6, 1.7],
+      "target": [0.05, 0.0, 0.55],
+      "focal_length": 26.0
+    },
+    "front": {
+      "eye": [2.6, 0.0, 0.55],
+      "target": [0.05, 0.0, 0.3],
+      "focal_length": 32.0
+    },
+    "side": {
+      "eye": [0.05, -2.6, 0.55],
+      "target": [0.05, 0.0, 0.3],
+      "focal_length": 32.0
+    },
+    "arm": {
+      "eye": [1.1, -0.85, 0.7],
+      "target": [0.35, 0.0, 0.35],
+      "focal_length": 40.0
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "merge_fixed_joints": true,
+  "fix_base": true,
+  "self_collision": false,
+  "create_physics_scene": false,
+  "make_default_prim": true,
+  "import_inertia_tensor": true
+}
